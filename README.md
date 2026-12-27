@@ -12,6 +12,8 @@ Landing page: https://aslamyh0660.github.io/sharea-landing-page/
 | [`bot/BOT_MENU.md`](bot/BOT_MENU.md) | The full menu of the bot, every button and its exact Arabic/English text |
 | [`DECISIONS.md`](DECISIONS.md) | What is already decided: scope, host, domain, payment, live chat, prices |
 | [`skill/SKILL.md`](skill/SKILL.md) | The step-by-step build: design preview → host and domain → WordPress/WooCommerce → bilingual → theme → products → service pages → live chat → eNamad → gateway → test → handover |
+| [`skill/PAGES.md`](skill/PAGES.md) | Which page to design first and in what order, where the hamburger menu, bottom bar and chat bubble go, what every page holds, and its texts in Arabic with Persian meaning |
+| [`reference/landing-page/`](reference/landing-page/) | Full source of the current Al-Sharea landing page (Material 3 Expressive, navy + gold, gold profile logo). The store must match it as one brand. Screenshot: `reference/landing-page-screenshot.jpg` |
 | `brand/images/` | Channel logo, emblem and the printed posters, as visual reference |
 
 ## Rules in one breath
